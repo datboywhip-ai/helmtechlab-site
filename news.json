@@ -1,89 +1,89 @@
 {
-  "updated": "2026-11-27T21:59:45.890Z",
+  "updated": "2026-12-01T03:54:27.970Z",
   "items": [
     {
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "date": "2026-11-27T14:00:00.000Z",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "date": "2026-11-30T23:06:28.000Z",
       "source": "The Verge",
-      "summary": "Android users can now build personalized widgets using conversational AI tools, making rapid mobile micro-app development accessible to non-technical users."
+      "summary": "Anthropic confirmed its models have not compromised standard encryption, reassuring businesses that existing cybersecurity protocols remain secure despite recent speculation."
     },
     {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "date": "2026-11-27T00:00:00.000Z",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "date": "2026-11-30T22:19:21.000Z",
+      "source": "Ars Technica",
+      "summary": "Valve canceled its February Steam Next Fest after an influx of low-quality AI games overwhelmed its review pipeline, highlighting platform risks from automated content generation."
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "date": "2026-11-30T22:15:02.000Z",
       "source": "Hugging Face",
-      "summary": "Hugging Face demonstrated video generation using the LTX-2.5 model on Trainium3 chips, expanding hardware alternatives for compute-heavy generative media workflows."
+      "summary": "Hugging Face released its Fall 2026 report detailing the current state of open-source AI, offering builders visibility into ecosystem growth and adoption trends."
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "date": "2026-11-26T20:03:54.000Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia halted server shipments to several Southeast Asian countries following tighter U.S. export controls, potentially disrupting regional AI infrastructure expansion."
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "date": "2026-11-30T22:07:30.000Z",
+      "source": "Ars Technica",
+      "summary": "China introduced export restrictions on robotics hardware, threatening vital supply chains for American manufacturers and robotics developers."
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "date": "2026-11-26T16:00:00.000Z",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "date": "2026-11-30T21:17:40.000Z",
       "source": "TechCrunch",
-      "summary": "The massive commercial success of Grand Theft Auto VI highlights the enduring market value of heavily human-crafted products alongside the rise of enterprise AI."
+      "summary": "OpenAI leadership advocated for pacing superintelligence development, signaling growing industry concern over advanced models even as regulatory enforcement plans remain undefined."
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "date": "2026-11-30T20:32:52.000Z",
+      "source": "The Verge",
+      "summary": "The College Board suffered a data breach exposing student and professional information, warning that attackers used advanced AI tools to compromise its systems."
+    },
+    {
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "date": "2026-11-30T20:09:28.000Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI’s newest model solved an anonymous historical mystery, demonstrating powerful pattern recognition capabilities that raise future privacy and de-anonymization concerns for organizations."
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "2026-11-30T18:19:07.000Z",
+      "source": "MIT Technology Review",
+      "summary": "Artificial intelligence helped solve a leading mathematical problem, demonstrating how automated reasoning is expanding into complex theoretical research."
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "date": "2026-11-30T17:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google detailed how autonomous agents and Gemini 4 are transforming software engineering workflows, previewing how automation will reshape developer productivity."
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30T08:00:00.000Z",
+      "source": "OpenAI",
+      "summary": "Netomi launched an enterprise platform using OpenAI models to dynamically tailor digital customer experiences, demonstrating practical commercial adoption of autonomous agents."
     },
     {
       "title": "Come for the Games, Stay for the Community With GeForce NOW",
       "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
       "date": "2026-11-26T14:00:22.000Z",
       "source": "NVIDIA",
-      "summary": "Nvidia is spotlighting community engagement across its GeForce NOW cloud gaming platform, showing how streaming infrastructure supports broader digital social ecosystems."
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date": "2026-11-26T11:37:17.000Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face launched a benchmark dashboard for running llama.cpp on AMD Ryzen and Radeon chips, helping builders evaluate local AI inference on AMD hardware."
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "date": "2026-11-26T09:54:40.000Z",
-      "source": "The Verge",
-      "summary": "Forty-two state attorneys general are moving to block Character.AI from selling private user chat logs during bankruptcy proceedings, signaling heightened regulatory scrutiny of AI data privacy."
-    },
-    {
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "date": "2026-11-25T16:47:14.000Z",
-      "source": "Ars Technica",
-      "summary": "Military forces increasingly view cloud infrastructure and data centers as strategic wartime targets, raising physical resilience and redundancy concerns for digital businesses."
-    },
-    {
-      "title": "AI is straining America’s open records systems",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "date": "2026-11-25T10:00:00.000Z",
-      "source": "MIT Technology Review",
-      "summary": "Automated public records requests powered by AI are overwhelming local government administrators, exposing operational bottlenecks in civic data transparency systems."
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "date": "2026-11-24T16:00:00.000Z",
-      "source": "Google AI",
-      "summary": "The Golden State sports organization partnered with Google Gemini to enhance fan experiences and enterprise operations, illustrating AI integration into live entertainment venues."
+      "summary": "Nvidia spotlighted community engagement initiatives across GeForce NOW, illustrating how cloud gaming platforms leverage social features to drive user retention."
     },
     {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "date": "2026-11-24T13:07:53.000Z",
       "source": "Google DeepMind",
-      "summary": "Google DeepMind released Mass Spec Skills on Google Antigravity to interpret tandem mass spectra, accelerating molecular identification for scientific and pharmaceutical research."
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "date": "2026-11-24T13:00:00.000Z",
-      "source": "OpenAI",
-      "summary": "OpenAI demonstrated that GPT-6 models can design functional protein structures and sequences, marking a significant step toward using general AI for biological engineering."
+      "summary": "Google DeepMind launched molecular identification tools for Google Antigravity, expanding automated analytical capabilities for scientific research and development."
     }
   ]
 }
