@@ -1,77 +1,89 @@
 {
-  "updated": "2026-12-03T15:54:18.363Z",
+  "updated": "2026-12-04T21:30:11.809Z",
   "items": [
     {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "date": "2026-12-03T15:48:02.000Z",
-      "source": "TechCrunch"
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "2026-12-04T21:02:42.000Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI faces criticism for allegedly restricting independent evaluators within its lab, raising concerns over external oversight and safety transparency."
     },
     {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "date": "2026-12-03T15:17:42.000Z",
-      "source": "TechCrunch"
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "date": "2026-12-04T20:37:49.000Z",
+      "source": "Ars Technica",
+      "summary": "Defense robotics startup Foundation is collapsing amid missed payrolls and an ousted co-founder's lawsuit accusing its chief executive of fraud."
     },
     {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "date": "2026-12-03T15:16:24.000Z",
-      "source": "The Verge"
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "date": "2026-12-04T19:48:39.000Z",
+      "source": "Ars Technica",
+      "summary": "Ars Technica is hosting an event with AI Bill of Rights contributor Alondra Nelson to discuss ensuring artificial intelligence serves the public good."
     },
     {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "date": "2026-12-03T15:00:00.000Z",
-      "source": "The Verge"
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "date": "2026-12-04T18:52:15.000Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia chief executive Jensen Huang's congressional testimony aimed at resolving chip-smuggling claims ended up intensifying scrutiny of the business."
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "2026-12-03T14:00:00.000Z",
-      "source": "OpenAI"
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "date": "2026-12-04T18:45:03.000Z",
+      "source": "The Verge",
+      "summary": "Donald Trump voiced support for Nvidia CEO Jensen Huang following congressional hearings, signaling unpredictable political pressure on the chipmaker."
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-04T16:00:00.000Z",
+      "source": "OpenAI",
+      "summary": "OpenAI is offering discounted ChatGPT Enterprise access to eligible California public agencies, reducing costs for government organizations adopting generative AI."
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04T15:30:06.000Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face released Ash, a physical artificial intelligence model built specifically to operate on edge computing devices."
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "date": "2026-12-04T13:57:34.000Z",
+      "source": "The Verge",
+      "summary": "DoorDash disclosed a cyberattack involving automated AI tools that exposed customer address and contact details, underscoring growing automated security threats."
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "date": "2026-12-03T23:53:06.000Z",
+      "source": "NVIDIA",
+      "summary": "An Nvidia networking executive explained how advanced networking links diverse server components into a unified system to power large-scale AI infrastructure."
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03T18:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google updated the Gemini API to let developers alter instructions and tools mid-conversation while preserving prompt caches to improve efficiency."
     },
     {
       "title": "Rethinking governance for AI at scale",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "date": "2026-12-03T14:00:00.000Z",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "date": "2026-12-03T14:00:00.000Z",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "date": "2026-12-03T05:01:31.000Z",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "date": "2026-12-02T21:58:18.000Z",
-      "source": "NVIDIA"
-    },
-    {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "date": "2026-12-02T19:21:36.000Z",
-      "source": "Ars Technica"
+      "source": "MIT Technology Review",
+      "summary": "MIT Technology Review advocates integrating frictionless, intuitive governance directly into AI architectures to manage models safely at scale."
     },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "date": "2026-12-01T17:01:46.000Z",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "date": "2026-11-30T17:00:00.000Z",
-      "source": "Google AI"
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind revealed CellGemma, a new model designed to predict cellular responses to accelerate oncology and cancer research."
     }
   ]
 }
