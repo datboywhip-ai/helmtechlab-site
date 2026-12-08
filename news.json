@@ -1,89 +1,77 @@
 {
-  "updated": "2026-12-04T21:30:11.809Z",
+  "updated": "2026-12-08T03:00:09.315Z",
   "items": [
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-04T21:02:42.000Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI faces criticism for allegedly restricting independent evaluators within its lab, raising concerns over external oversight and safety transparency."
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "date": "2026-12-07T23:21:34.000Z",
+      "source": "TechCrunch"
     },
     {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "date": "2026-12-04T20:37:49.000Z",
-      "source": "Ars Technica",
-      "summary": "Defense robotics startup Foundation is collapsing amid missed payrolls and an ousted co-founder's lawsuit accusing its chief executive of fraud."
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "date": "2026-12-07T23:05:46.000Z",
+      "source": "NVIDIA"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "date": "2026-12-04T19:48:39.000Z",
-      "source": "Ars Technica",
-      "summary": "Ars Technica is hosting an event with AI Bill of Rights contributor Alondra Nelson to discuss ensuring artificial intelligence serves the public good."
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "date": "2026-12-07T22:09:17.000Z",
+      "source": "NVIDIA"
     },
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "date": "2026-12-04T18:52:15.000Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia chief executive Jensen Huang's congressional testimony aimed at resolving chip-smuggling claims ended up intensifying scrutiny of the business."
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-07T21:23:35.000Z",
+      "source": "TechCrunch"
     },
     {
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "date": "2026-12-04T18:45:03.000Z",
-      "source": "The Verge",
-      "summary": "Donald Trump voiced support for Nvidia CEO Jensen Huang following congressional hearings, signaling unpredictable political pressure on the chipmaker."
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "date": "2026-12-07T19:02:43.000Z",
+      "source": "Ars Technica"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "2026-12-04T16:00:00.000Z",
-      "source": "OpenAI",
-      "summary": "OpenAI is offering discounted ChatGPT Enterprise access to eligible California public agencies, reducing costs for government organizations adopting generative AI."
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "date": "2026-12-07T18:28:21.000Z",
+      "source": "MIT Technology Review"
     },
     {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "date": "2026-12-04T15:30:06.000Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face released Ash, a physical artificial intelligence model built specifically to operate on edge computing devices."
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "date": "2026-12-07T18:26:12.000Z",
+      "source": "The Verge"
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "date": "2026-12-04T13:57:34.000Z",
-      "source": "The Verge",
-      "summary": "DoorDash disclosed a cyberattack involving automated AI tools that exposed customer address and contact details, underscoring growing automated security threats."
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "2026-12-07T18:00:00.000Z",
+      "source": "Google AI"
     },
     {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "date": "2026-12-03T23:53:06.000Z",
-      "source": "NVIDIA",
-      "summary": "An Nvidia networking executive explained how advanced networking links diverse server components into a unified system to power large-scale AI infrastructure."
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "date": "2026-12-07T17:52:54.000Z",
+      "source": "Ars Technica"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-03T18:00:00.000Z",
-      "source": "Google AI",
-      "summary": "Google updated the Gemini API to let developers alter instructions and tools mid-conversation while preserving prompt caches to improve efficiency."
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "Hugging Face"
     },
     {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "date": "2026-12-03T14:00:00.000Z",
-      "source": "MIT Technology Review",
-      "summary": "MIT Technology Review advocates integrating frictionless, intuitive governance directly into AI architectures to manage models safely at scale."
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05T09:00:00.000Z",
+      "source": "OpenAI"
     },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "date": "2026-12-01T17:01:46.000Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind revealed CellGemma, a new model designed to predict cellular responses to accelerate oncology and cancer research."
+      "source": "Google DeepMind"
     }
   ]
 }
