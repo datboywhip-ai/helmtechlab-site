@@ -95,5 +95,9 @@ export function renderNews(items, updatedIso) {
 export function inject(html, body) {
   const re = /(<!-- NEWS:START -->)[\s\S]*?(<!-- NEWS:END -->)/;
   if (!re.test(html)) throw new Error('NEWS markers not found in index.html');
-  return html.replace(re, `$1\n${body}\n  $2`);
+  // Use a function, not a replacement string: a headline like "raises $20M" would
+  // otherwise be read as the $2 group and duplicate the END marker.
+  const out = html.replace(re, (_, start, end) => `${start}\n${body}\n  ${end}`);
+  if (out.split('<!-- NEWS:END -->').length !== 2) throw new Error('index.html must contain exactly one NEWS:END marker');
+  return out;
 }
