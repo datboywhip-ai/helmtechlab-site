@@ -64,6 +64,10 @@ t('inject replaces only the marked block and fails loudly without markers', () =
   assert.equal(inject(page, 'NEW'), 'a<!-- NEWS:START -->\nNEW\n  <!-- NEWS:END -->b');
   assert.equal(inject(inject(page, 'X'), 'Y'), 'a<!-- NEWS:START -->\nY\n  <!-- NEWS:END -->b');
   assert.throws(() => inject('no markers', 'x'));
+  // A dollar amount in a headline must not be read as a replacement pattern ($2, $&, $')
+  const money = inject(page, 'Startup raises $20M and $& and $\' too');
+  assert.equal(money, "a<!-- NEWS:START -->\nStartup raises $20M and $& and $' too\n  <!-- NEWS:END -->b");
+  assert.equal(money.split('<!-- NEWS:END -->').length, 2);
   assert.equal(esc(`<'&">`), '&lt;&#39;&amp;&quot;&gt;');
 });
 

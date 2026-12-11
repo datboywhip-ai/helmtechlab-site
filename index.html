@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="We build AI software that actually ships. Live products, real infrastructure, proof before pitch.">
 <meta name="twitter:image" content="https://helmtechlab.com/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Helm Tech Lab","url":"https://helmtechlab.com/","logo":"https://helmtechlab.com/favicon.svg","email":"hello@helmtechlab.com","sameAs":["https://github.com/datboywhip-ai"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Helm Tech Lab","url":"https://helmtechlab.com/","logo":"https://helmtechlab.com/favicon.svg","email":"support@helmtechlab.com","sameAs":["https://github.com/datboywhip-ai"]}
 </script>
 <style>
   :root {
@@ -213,6 +213,11 @@
   .news-card p { color: var(--text-dim); font-size: 0.93rem; }
   .news-meta { font-size: 0.78rem; color: var(--text-dim); letter-spacing: 0.02em; }
   .news-source { color: var(--cyan); font-weight: 600; }
+  .shop-band { max-width:1100px; width:90%; margin:0 auto 10px; padding:26px 32px; background:var(--bg-alt); border:1px solid var(--cyan); border-radius:14px; display:flex; gap:20px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+  .shop-band p { color:var(--text-dim); max-width:640px; }
+  .shop-band strong { color:var(--text); }
+  .shop-band .btn { margin-right:0; white-space:nowrap; }
+  @media (max-width: 640px) { nav a.hide-sm { display:none; } }
   .news-updated, .news-empty { color: var(--text-dim); font-size: 0.82rem; margin-top: 18px; }
 </style>
 </head>
@@ -221,10 +226,10 @@
 <header>
   <div class="logo">HELM TECH <span class="glow-text">LAB</span></div>
   <nav>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#in-house">In-House</a>
-    <a href="#services">Services</a>
-    <a href="#ai-news">AI News</a>
+    <a href="/shops">For Shops</a>
+    <a href="/pricing">Pricing</a>
+    <a href="#portfolio" class="hide-sm">Portfolio</a>
+    <a href="/about" class="hide-sm">About</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -235,6 +240,11 @@
   <a href="#portfolio" class="btn btn-primary">See the Work</a>
   <a href="#contact" class="btn btn-secondary">Get in Touch</a>
 </section>
+
+<div class="shop-band">
+  <p><strong>Run a diesel shop, mobile repair or a small fleet in DFW?</strong> Stop losing jobs to missed calls with a shop website, an AI call catcher and monthly ads.</p>
+  <a href="/shops" class="btn btn-primary">See the Shop Growth package →</a>
+</div>
 
 <section id="portfolio">
   <div class="section-label">Portfolio</div>
@@ -407,51 +417,6 @@
     </article>
   </div>
   <p class="news-updated">Updated Dec 9, 2026 · refreshed every Monday, Wednesday and Friday. Headlines link to the original publishers; summaries are written by Helm Tech Lab's AI.</p>
-  <!-- NEWS:END -->0M to let AI agents turn your market predictions into stock portfolios</a></h4>
-      <p>Supertake raised twenty million dollars to develop an AI platform that converts market predictions directly into investment portfolios without manual stock selection.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">Ars Technica</span> · <time datetime="2026-11-23T21:30:44.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/" target="_blank" rel="noopener noreferrer">States sue SpaceX to stop Grok from generating child sex images, revenge porn</a></h4>
-      <p>Multiple states filed a lawsuit against SpaceX over allegations that its Grok model generates illicit imagery despite existing screening measures.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">OpenAI</span> · <time datetime="2026-11-23T21:20:00.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener noreferrer">OpenAI and Cisco introduce Shirudo</a></h4>
-      <p>OpenAI and Cisco launched an open-source Linux runtime called Shirudo to help organizations safeguard active systems while applying software updates.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">MIT Technology Review</span> · <time datetime="2026-11-23T17:36:08.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/" target="_blank" rel="noopener noreferrer">A legendary philosopher isn’t buying Anthropic’s consciousness argument</a></h4>
-      <p>A prominent philosopher questioned Anthropic&#39;s investor disclosure regarding potential AI consciousness, adding critical perspective to debates surrounding artificial sentience.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">Hugging Face</span> · <time datetime="2026-11-23T17:20:37.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://huggingface.co/blog/allenai/robotrack" target="_blank" rel="noopener noreferrer">RoboTrack: Point tracking for real-world robotic manipulation</a></h4>
-      <p>Hugging Face introduced RoboTrack, a framework designed to improve point tracking for physical robotic manipulation tasks.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">NVIDIA</span> · <time datetime="2026-11-23T17:00:08.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/" target="_blank" rel="noopener noreferrer">Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season</a></h4>
-      <p>Nvidia launched a seasonal campaign highlighting how its technology tools can support builders, creators, and gamers pursuing creative technical projects.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">Google AI</span> · <time datetime="2026-11-23T17:00:00.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" target="_blank" rel="noopener noreferrer">A more tailored Google Search that’s uniquely yours</a></h4>
-      <p>Google introduced an opt-in search feature allowing users to connect personal apps like Drive and Wallet to personalize AI-driven responses.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">Google DeepMind</span> · <time datetime="2026-11-23T16:59:40.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" target="_blank" rel="noopener noreferrer">Finding faster quantum algorithms with agents and formal verification</a></h4>
-      <p>Google DeepMind combined autonomous agents with formal verification methods to accelerate quantum algorithms designed for complex fusion and chemistry research.</p>
-    </article>
-    <article class="news-card">
-      <div class="news-meta"><span class="news-source">Ars Technica</span> · <time datetime="2026-11-23T15:46:18.000Z">Nov 23, 2026</time></div>
-      <h4><a href="https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/" target="_blank" rel="noopener noreferrer">Jensen Huang reinstated as Nvidia CEO, board chair</a></h4>
-      <p>Jensen Huang was reinstated as Nvidia&#39;s CEO and board chair following public backing and outreach from Donald Trump.</p>
-    </article>
-  </div>
-  <p class="news-updated">Updated Nov 23, 2026 · refreshed every Monday, Wednesday and Friday. Headlines link to the original publishers; summaries are written by Helm Tech Lab's AI.</p>
   <!-- NEWS:END -->
 </section>
 
@@ -481,11 +446,12 @@
     <button type="submit" class="btn btn-primary" id="cf-submit">Send message</button>
     <div class="form-status" id="cf-status" role="status" aria-live="polite"></div>
   </form>
-  <p class="alt-contact">Prefer email? <a href="mailto:hello@helmtechlab.com">hello@helmtechlab.com</a></p>
+  <p class="alt-contact">Prefer email? <a href="mailto:support@helmtechlab.com">support@helmtechlab.com</a></p>
 </div>
 
 <footer>
-  <div class="footer-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+  <div class="footer-links"><a href="/shops">For Shops</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+  <div style="margin-bottom:8px">Questions? <a href="mailto:support@helmtechlab.com" style="margin:0">support@helmtechlab.com</a></div>
   &copy; 2026 Helm Tech Lab. Built with the same tools we sell.
 </footer>
 
@@ -496,7 +462,7 @@
   var btn = document.getElementById('cf-submit');
   var status = document.getElementById('cf-status');
   var fields = ['name', 'email', 'message'];
-  var mailtoFallback = 'Something went wrong sending that. Please email <a href="mailto:hello@helmtechlab.com">hello@helmtechlab.com</a> directly.';
+  var mailtoFallback = 'Something went wrong sending that. Please email <a href="mailto:support@helmtechlab.com">support@helmtechlab.com</a> directly.';
 
   function setStatus(kind, html) {
     status.className = 'form-status' + (kind ? ' ' + kind : '');

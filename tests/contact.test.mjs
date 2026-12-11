@@ -71,6 +71,36 @@ await t('forwards to webhook; 502 when every target fails', async () => {
   assert.equal(s, 502);
   globalThis.fetch = realFetch;
 });
+await t('shop check: requires phone and business type, stores extra fields', async () => {
+  const shop = { form: 'shop-check', name: 'Ray', email: 'ray@example.com', phone: '(214) 555-0134', company: 'Ray Diesel',
+    business_type: 'diesel-shop', city: 'Mesquite', interest: 'shop-growth', consent: true, message: '' };
+  const LEADS = kv();
+  let [s, b] = await call(req(shop), { LEADS });
+  assert.equal(s, 200); assert.equal(b.ok, true);
+  const lead = JSON.parse([...LEADS.store.values()][0]);
+  assert.equal(lead.form, 'shop-check'); assert.equal(lead.company, 'Ray Diesel'); assert.equal(lead.consent, true);
+  assert.equal(lead.business_type, 'diesel-shop'); assert.equal(lead.interest, 'shop-growth');
+  [s, b] = await call(req({ ...shop, phone: '555', business_type: 'spaceship' }), { LEADS: kv() });
+  assert.equal(s, 422); assert.deepEqual(Object.keys(b.fields).sort(), ['business_type', 'phone']);
+  // unknown interest is dropped, not stored; consent must be a real true
+  const L2 = kv();
+  await call(req({ ...shop, interest: '<script>', consent: 'yes' }), { LEADS: L2 });
+  const l2 = JSON.parse([...L2.store.values()][0]);
+  assert.equal(l2.interest, ''); assert.equal(l2.consent, false);
+});
+await t('contact form ignores shop-only fields', async () => {
+  const LEADS = kv();
+  await call(req({ ...good, phone: '2145550134', company: 'X' }), { LEADS });
+  const lead = JSON.parse([...LEADS.store.values()][0]);
+  assert.equal(lead.form, 'contact'); assert.equal(lead.phone, undefined);
+});
+await t('sheet target gets token + lead and counts as delivered', async () => {
+  const realFetch = globalThis.fetch; let seen;
+  globalThis.fetch = async (u, o) => { seen = { u, body: JSON.parse(o.body) }; return new Response('ok', { status: 200 }); };
+  const [s] = await call(req(good), { LEAD_SHEET_URL: 'https://script.google.com/macros/s/abc/exec', LEAD_SHEET_TOKEN: 't0k' });
+  assert.equal(s, 200); assert.equal(seen.body.token, 't0k'); assert.equal(seen.body.lead.email, 'dana@example.com');
+  globalThis.fetch = realFetch;
+});
 await t('non-POST methods get 405', async () => {
   const res = await onRequest(); assert.equal(res.status, 405); assert.equal(res.headers.get('allow'), 'POST');
 });
