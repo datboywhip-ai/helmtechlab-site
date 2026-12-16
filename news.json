@@ -1,77 +1,89 @@
 {
-  "updated": "2026-12-15T10:51:27.088Z",
+  "updated": "2026-12-16T21:46:43.579Z",
   "items": [
     {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "date": "2026-12-15T08:24:23.000Z",
-      "source": "MIT Technology Review"
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "2026-12-16T20:48:54.000Z",
+      "source": "TechCrunch",
+      "summary": "State attorneys general are applying existing nuisance and negligence laws to curb frontier AI risks, signaling immediate legal exposure for developers without waiting for new legislative statutes."
     },
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "date": "2026-12-15T00:46:47.000Z",
-      "source": "TechCrunch"
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "2026-12-16T20:40:00.000Z",
+      "source": "TechCrunch",
+      "summary": "TechCrunch published an updated timeline tracking executive instability following Nvidia CEO Jensen Huang's resignation and reinstatement, spotlighting leadership governance risks at the premier AI hardware manufacturer."
     },
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "date": "2026-12-14T21:49:44.000Z",
-      "source": "Hugging Face"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16T20:03:38.000Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind announced Gemini Live 1 and Gemini Live Duplex 1 to advance natural conversational capabilities, providing builders with upgraded speech interfaces for enterprise interactions."
     },
     {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "date": "2026-12-14T20:41:52.000Z",
-      "source": "TechCrunch"
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "date": "2026-12-16T18:47:34.000Z",
+      "source": "Ars Technica",
+      "summary": "Russian recruiters deployed Silicon Valley AI and social media platforms to enlist foreign fighters, underscoring urgent content moderation and liability challenges facing commercial software providers."
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "date": "2026-12-14T20:00:00.000Z",
-      "source": "OpenAI"
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "date": "2026-12-16T18:30:00.000Z",
+      "source": "The Verge",
+      "summary": "Meta launched a beta feature enabling US users to activate smart glasses using the Muse assistant, advancing hands-free multimodal AI tools for retail and productivity applications."
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "date": "2026-12-14T19:00:00.000Z",
-      "source": "The Verge"
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "date": "2026-12-16T18:20:59.000Z",
+      "source": "The Verge",
+      "summary": "Google settled with the FTC to allow schools to opt out of search AI summaries, demonstrating rising regulatory pressure to maintain controls on enterprise AI deployment."
     },
     {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "date": "2026-12-14T18:32:19.000Z",
-      "source": "The Verge"
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "date": "2026-12-16T17:49:10.000Z",
+      "source": "Ars Technica",
+      "summary": "Google faced a one billion dollar settlement over mandatory AI search in education, showing builders that aggressive automated rollouts without institutional consent carry major financial consequences."
     },
     {
-      "title": "The AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "date": "2026-12-14T18:07:49.000Z",
-      "source": "MIT Technology Review"
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "date": "2026-12-16T14:00:00.000Z",
+      "source": "MIT Technology Review",
+      "summary": "Cloudflare data confirmed that automated bots now surpass humans in web traffic volume, raising critical security and audience verification concerns for digital business operators."
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "date": "2026-12-16T12:20:44.000Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face released its Memo Series to share strategic and technical perspectives with builders constructing applications across the open-source machine learning ecosystem."
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16T00:00:00.000Z",
+      "source": "OpenAI",
+      "summary": "Deutsche Telekom integrated OpenAI models to power real-time phone call translation, proving how businesses can embed advanced voice AI into existing communication infrastructures."
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15T18:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google unveiled an experimental Flow agent that converts text briefs into finished multi-shot videos, automating complex video generation workflows for marketing and content production."
     },
     {
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "date": "2026-12-14T17:00:57.000Z",
-      "source": "NVIDIA"
-    },
-    {
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "date": "2026-12-14T17:00:04.000Z",
-      "source": "Ars Technica"
-    },
-    {
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "date": "2026-12-11T14:59:34.000Z",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "date": "2026-12-10T17:00:00.000Z",
-      "source": "Google AI"
+      "source": "NVIDIA",
+      "summary": "Nvidia published guidance detailing how businesses can leverage open models and custom datasets to build specialized, production-ready AI applications on standard hardware stacks."
     }
   ]
 }
