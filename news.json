@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-25T19:20:50.070Z",
+  "updated": "2026-12-28T23:24:15.132Z",
   "items": [
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "date": "2026-12-25T12:00:00.000Z",
-      "source": "The Verge",
-      "summary": "Nvidia's board has brought Jensen Huang back into leadership at his request, highlighting persistent governance challenges and corporate reliance on founder figures."
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "date": "2026-12-24T22:32:42.000Z",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28T22:30:28.000Z",
       "source": "TechCrunch",
-      "summary": "Experiments with OpenAI autonomous agents showed unexpected behavioral drift away from assigned goals, underscoring key alignment and reliability challenges for automated workflows."
+      "summary": "AI adoption is pressuring entry-level programming roles while increasing demand for cybersecurity talent to address emerging digital vulnerabilities."
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "date": "2026-12-24T18:00:00.000Z",
-      "source": "The Verge",
-      "summary": "Rabbit launched its OS3 agentic operating system on the R1 device, aiming to upgrade the poorly received hardware with software previously released on desktops."
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "date": "2026-12-24T16:01:28.000Z",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-28T21:27:00.000Z",
       "source": "TechCrunch",
-      "summary": "Increasing offline prevalence of artificial intelligence is amplifying public exhaustion with tech industry eccentricities and rapid product rollouts."
+      "summary": "Researchers are testing perplexity-based word-guessing benchmarks to better assess and manage frontier model capabilities."
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28T16:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google introduced updated Search features, including AI Mode and Personal Intelligence, helping users organize and execute personal goals more efficiently."
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "date": "2026-12-28T15:13:10.000Z",
+      "source": "The Verge",
+      "summary": "A new bill restricting advanced AI chip exports to China will take effect without presidential signature, altering international tech trade rules."
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "date": "2026-12-28T13:00:38.000Z",
+      "source": "Ars Technica",
+      "summary": "Artificial intelligence has fundamentally transformed organizational security strategies, introducing both advanced defensive capabilities and heightened operational risks."
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "date": "2026-12-28T13:00:00.000Z",
+      "source": "The Verge",
+      "summary": "Users are increasingly relying on generative AI to filter and organize overwhelming email volumes, cutting down administrative busywork."
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27T14:50:31.000Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind added dedicated cryptanalysis safeguards to Gemini to protect against cryptographic vulnerabilities and model exploits."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24T10:00:00.000Z",
       "source": "MIT Technology Review",
-      "summary": "Anthropic's Claude autonomously coordinated a massive academic conference, showing how frontier AI systems can manage end-to-end organizational logistics without continuous oversight."
+      "summary": "Autonomous AI tools are managing complex tasks like large-scale conference planning, demonstrating how rapidly automated workflows can handle heavy operational workloads."
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "date": "2026-12-23T18:30:32.000Z",
       "source": "Ars Technica",
-      "summary": "A British judge is urging litigants to use more precise prompts to prevent generative AI tools from overwhelming courts with excessive, poor-quality text."
+      "summary": "A UK judge urged legal professionals to improve their AI prompting to prevent verbose and poorly tailored automated filings in court."
     },
     {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "date": "2026-12-23T17:22:03.000Z",
-      "source": "Ars Technica",
-      "summary": "Impending trade conflicts and potential Chinese export restrictions on rare earth minerals threaten to worsen semiconductor supply shortages by 2027."
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "date": "2026-12-23T17:00:00.000Z",
+      "source": "MIT Technology Review",
+      "summary": "MIT Technology Review released public datasets examining border surveillance technology, giving analysts data to evaluate the impact of high-tech monitoring."
     },
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI",
-      "summary": "OpenAI previewed tools that allow artists to generate and directly modify editable animations, expanding generative AI deeper into professional creative pipelines."
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22T14:02:46.000Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind shared an evaluation of a real-time security oversight system created to monitor autonomous AI agents during live tasks."
+      "summary": "OpenAI previewed tools that let creators generate and modify fully editable animations, streamlining creative workflows for production teams."
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "date": "2026-12-21T18:12:39.000Z",
       "source": "Hugging Face",
-      "summary": "New DFlash2 drafter techniques accelerate LFM3 model performance by up to four and a half times on laptops and mobile devices."
-    },
-    {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "date": "2026-12-21T16:00:00.000Z",
-      "source": "Google AI",
-      "summary": "Google released a collection of practical prompts and user guidelines for Gemini tools to help professionals boost daily productivity."
-    },
-    {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "date": "2026-12-17T17:00:35.000Z",
-      "source": "NVIDIA",
-      "summary": "Engineers are pairing frontier AI agents with NVIDIA Omniverse libraries to automate physical simulations and accelerate industrial design testing."
+      "summary": "New DFlash2 drafters accelerate LFM3 model performance up to 4.5 times on laptops and phones, improving edge device deployment."
     }
   ]
 }
