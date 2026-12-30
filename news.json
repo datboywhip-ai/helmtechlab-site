@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-28T23:24:15.132Z",
+  "updated": "2026-12-30T20:16:50.785Z",
   "items": [
     {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "date": "2026-12-28T22:30:28.000Z",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "date": "2026-12-30T15:27:00.000Z",
       "source": "TechCrunch",
-      "summary": "AI adoption is pressuring entry-level programming roles while increasing demand for cybersecurity talent to address emerging digital vulnerabilities."
+      "summary": "A walkthrough explains how to disable automated Gemini writing prompts in Google Docs to help users maintain an uninterrupted document workflow."
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "date": "2026-12-28T21:27:00.000Z",
-      "source": "TechCrunch",
-      "summary": "Researchers are testing perplexity-based word-guessing benchmarks to better assess and manage frontier model capabilities."
-    },
-    {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "date": "2026-12-28T16:00:00.000Z",
-      "source": "Google AI",
-      "summary": "Google introduced updated Search features, including AI Mode and Personal Intelligence, helping users organize and execute personal goals more efficiently."
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "date": "2026-12-28T15:13:10.000Z",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "date": "2026-12-30T14:28:47.000Z",
       "source": "The Verge",
-      "summary": "A new bill restricting advanced AI chip exports to China will take effect without presidential signature, altering international tech trade rules."
+      "summary": "The FBI is investigating a security breach at Google where hackers stole Gemini code, highlighting critical intellectual property risks for enterprises relying on top-tier models."
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "date": "2026-12-30T13:00:00.000Z",
+      "source": "The Verge",
+      "summary": "Specialized cloud providers funded by Nvidia face potential turmoil by 2027, creating capacity and pricing uncertainties for businesses renting high-demand AI compute."
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "date": "2026-12-30T00:02:26.000Z",
+      "source": "TechCrunch",
+      "summary": "Private statements from Meta's chief AI officer reveal a more critical internal reality, signaling potential differences between public marketing and actual model progress."
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google documented sixty major AI launches from 2026, giving builders a clear timeline of new enterprise tools, hardware, and flagship Gemini releases."
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI",
+      "summary": "Google recapped its artificial intelligence announcements from December 2026, helping business leaders track the latest feature rollouts across its technical ecosystem."
     },
     {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "date": "2026-12-28T13:00:38.000Z",
       "source": "Ars Technica",
-      "summary": "Artificial intelligence has fundamentally transformed organizational security strategies, introducing both advanced defensive capabilities and heightened operational risks."
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "date": "2026-12-28T13:00:00.000Z",
-      "source": "The Verge",
-      "summary": "Users are increasingly relying on generative AI to filter and organize overwhelming email volumes, cutting down administrative busywork."
+      "summary": "The expansion of AI in 2026 restructured enterprise security, requiring companies to evaluate both automated defensive capabilities and AI-driven vulnerabilities."
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "date": "2026-12-27T14:50:31.000Z",
       "source": "Google DeepMind",
-      "summary": "Google DeepMind added dedicated cryptanalysis safeguards to Gemini to protect against cryptographic vulnerabilities and model exploits."
+      "summary": "Google DeepMind revealed dedicated cryptanalysis protections for Gemini to defend the model against cryptographic exploits and structural security threats."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24T10:00:00.000Z",
       "source": "MIT Technology Review",
-      "summary": "Autonomous AI tools are managing complex tasks like large-scale conference planning, demonstrating how rapidly automated workflows can handle heavy operational workloads."
+      "summary": "An academic utilized Claude to plan a 1,600-person conference largely autonomously, demonstrating how advanced agent workflows can replace extensive administrative labor."
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "date": "2026-12-23T18:30:32.000Z",
       "source": "Ars Technica",
-      "summary": "A UK judge urged legal professionals to improve their AI prompting to prevent verbose and poorly tailored automated filings in court."
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "date": "2026-12-23T17:00:00.000Z",
-      "source": "MIT Technology Review",
-      "summary": "MIT Technology Review released public datasets examining border surveillance technology, giving analysts data to evaluate the impact of high-tech monitoring."
+      "summary": "A UK judge warned that imprecise AI prompts generate bloated legal filings, underscoring the need for careful prompt engineering in high-stakes professional work."
     },
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI",
-      "summary": "OpenAI previewed tools that let creators generate and modify fully editable animations, streamlining creative workflows for production teams."
+      "summary": "OpenAI previewed generative tools that produce fully editable animations, offering digital creators and studios faster ways to prototype and build video assets."
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "date": "2026-12-21T18:12:39.000Z",
       "source": "Hugging Face",
-      "summary": "New DFlash2 drafters accelerate LFM3 model performance up to 4.5 times on laptops and phones, improving edge device deployment."
+      "summary": "Hugging Face demonstrated that DFlash2 drafters accelerate LFM3 performance up to 4.5 times on consumer hardware, easing edge deployment for mobile applications."
     }
   ]
 }
