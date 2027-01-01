@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-30T20:16:50.785Z",
+  "updated": "2027-01-01T20:53:14.210Z",
   "items": [
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "date": "2026-12-30T15:27:00.000Z",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "date": "2027-01-01T18:00:00.000Z",
       "source": "TechCrunch",
-      "summary": "A walkthrough explains how to disable automated Gemini writing prompts in Google Docs to help users maintain an uninterrupted document workflow."
+      "summary": "Users can adopt specific techniques to curate their social media feeds, allowing professionals to maintain valuable online connections without suffering algorithm burnout."
     },
     {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "date": "2026-12-30T14:28:47.000Z",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "date": "2027-01-01T16:56:47.000Z",
       "source": "The Verge",
-      "summary": "The FBI is investigating a security breach at Google where hackers stole Gemini code, highlighting critical intellectual property risks for enterprises relying on top-tier models."
+      "summary": "Anthropic revealed it accidentally transmitted Claude chat titles and location data to a fraud prevention vendor for over two years, underscoring critical data privacy risks for enterprises."
     },
     {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "date": "2026-12-30T13:00:00.000Z",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "date": "2027-01-01T13:00:00.000Z",
       "source": "The Verge",
-      "summary": "Specialized cloud providers funded by Nvidia face potential turmoil by 2027, creating capacity and pricing uncertainties for businesses renting high-demand AI compute."
+      "summary": "New state regulations targeting algorithmic feeds, frontier model transparency, and deepfakes take effect, creating substantial new compliance obligations for AI and social platform developers."
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "date": "2026-12-30T00:02:26.000Z",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "date": "2027-01-01T12:00:59.000Z",
+      "source": "Ars Technica",
+      "summary": "Physical AI is actively reshaping labor and robotics supply chains despite emerging signs of a slowdown, presenting critical strategic considerations for automation leaders."
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "date": "2026-12-31T19:27:58.000Z",
       "source": "TechCrunch",
-      "summary": "Private statements from Meta's chief AI officer reveal a more critical internal reality, signaling potential differences between public marketing and actual model progress."
+      "summary": "Artificial intelligence systems are generating unfamiliar mathematical concepts that puzzle domain experts, highlighting new developments in autonomous machine problem-solving."
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-31T00:00:00.000Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face introduced Agentic Resource Discovery 1.0 and Banyan, providing infrastructure to connect autonomous AI agents directly to global open data sources."
     },
     {
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "date": "2026-12-29T15:00:00.000Z",
       "source": "Google AI",
-      "summary": "Google documented sixty major AI launches from 2026, giving builders a clear timeline of new enterprise tools, hardware, and flagship Gemini releases."
+      "summary": "Google published a timeline of sixty major AI launches from 2026, documenting substantial advancements across frontier Gemini models and device integrations."
     },
     {
       "title": "The latest AI news we announced in December 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "date": "2026-12-29T15:00:00.000Z",
       "source": "Google AI",
-      "summary": "Google recapped its artificial intelligence announcements from December 2026, helping business leaders track the latest feature rollouts across its technical ecosystem."
+      "summary": "Google outlined its December 2026 AI updates, providing developers and enterprises with a summary of the platform's latest technical developments."
     },
     {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "date": "2026-12-28T13:00:38.000Z",
       "source": "Ars Technica",
-      "summary": "The expansion of AI in 2026 restructured enterprise security, requiring companies to evaluate both automated defensive capabilities and AI-driven vulnerabilities."
+      "summary": "Artificial intelligence fundamentally transformed modern cybersecurity regimens throughout 2026, compelling business leaders to reevaluate both defensive protections and automated threat vectors."
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "date": "2026-12-27T14:50:31.000Z",
       "source": "Google DeepMind",
-      "summary": "Google DeepMind revealed dedicated cryptanalysis protections for Gemini to defend the model against cryptographic exploits and structural security threats."
+      "summary": "Google DeepMind implemented dedicated cryptanalysis safeguards for Gemini, establishing new security guardrails around cryptographic applications for its frontier models."
     },
     {
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24T10:00:00.000Z",
       "source": "MIT Technology Review",
-      "summary": "An academic utilized Claude to plan a 1,600-person conference largely autonomously, demonstrating how advanced agent workflows can replace extensive administrative labor."
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "date": "2026-12-23T18:30:32.000Z",
-      "source": "Ars Technica",
-      "summary": "A UK judge warned that imprecise AI prompts generate bloated legal filings, underscoring the need for careful prompt engineering in high-stakes professional work."
+      "summary": "An academic used Anthropic's Claude to autonomously coordinate a 1,600-person conference, demonstrating how generative agents can dramatically reduce operational labor for complex projects."
     },
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
       "date": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI",
-      "summary": "OpenAI previewed generative tools that produce fully editable animations, offering digital creators and studios faster ways to prototype and build video assets."
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "date": "2026-12-21T18:12:39.000Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face demonstrated that DFlash2 drafters accelerate LFM3 performance up to 4.5 times on consumer hardware, easing edge deployment for mobile applications."
+      "summary": "OpenAI previewed tools enabling creators to generate and refine fully editable animations, lowering production barriers for commercial creative workflows."
     }
   ]
 }
